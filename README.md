@@ -3,8 +3,6 @@
 
 Closing the eyes raised occipital alpha power (8 to 12 Hz) in **108 of 109 people** in open EEG data. On average, alpha was about **4.8 times as high** with eyes closed (paired t(108) = 15.74, p < 0.001, dz = 1.51). Analysed in Python with MNE.
 
-Change in alpha power across the scalp, eyes closed vs eyes open
-
 *Change in 8 to 12 Hz power, eyes closed vs eyes open, averaged over 109 subjects. Red means more alpha with eyes closed. The scale is centred on zero, so white means no change.*
 
 ## Question
@@ -48,6 +46,9 @@ Does closing the eyes increase occipital alpha power in open EEG data? Hans Berg
 - The direction was almost universal, but the size varied a lot between people. In the first 20 subjects the log ratio ran from about 0.02 to 1.46.
 - The effect survives the relative alpha control, so it isn't only a change in overall power.
 - The topomap shows the increase is strongest over posterior sites (occipital and parietal), not frontal ones. That argues against eye movements or other frontal artifacts driving it.
+   
+  <img width="105" height="111" alt="image" src="https://github.com/user-attachments/assets/8111d551-0d5f-4e14-8b80-cfedd0ba3ed5" />
+
 
 ## Limitations
 
